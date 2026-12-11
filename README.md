@@ -1,0 +1,31 @@
+# Hi, I'm Sudhir Gupta
+
+Tech Lead building **GenAI products** and **Python backends**. 9+ years in software, based in Noida, India.
+
+### What I work on
+
+- **AI products:** LLM assistants and agents with tool calling, hybrid RAG and evaluation, built on Claude and OpenAI models. I lead module work on XAVIA, an AI assistant for audio-visual system design.
+- **CAD and diagramming:** X-DRAW, a browser-based diagramming platform, including AI-generated drawings and DWG/DXF import and export.
+- **Leading engineers:** mentoring, code reviews, hiring and sprint planning.
+
+### Open source
+
+**[acadrust](https://github.com/hakanaktt/acadrust)**, a DXF/DWG library. I found that its DWG writer silently dropped large XDATA records:
+
+- [#843](https://github.com/hakanaktt/acadrust/pull/843): regression tests that reproduced the data loss
+- [#850](https://github.com/hakanaktt/acadrust/pull/850): tests and a fix for the same gap in non-entity objects
+
+### Tech I use
+
+| | |
+|---|---|
+| **Languages** | Python, JavaScript, SQL, Bash |
+| **Backend** | Django, FastAPI, Flask, Celery, REST APIs |
+| **GenAI** | Claude, OpenAI, LangChain, agents and tool calling, RAG, pgvector, LLM evaluation |
+| **Data** | PostgreSQL, MySQL, Redis, Elasticsearch |
+| **CAD** | DXF/DWG (ezdxf), mxGraph / draw.io, SVG |
+| **Infra** | Docker, Nginx, AWS (EC2, S3, RDS), Linux |
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/shrisudhir)
