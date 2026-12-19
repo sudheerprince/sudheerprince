@@ -15,6 +15,12 @@ Tech Lead building **GenAI products** and **Python backends**. 9+ years in softw
 - [#843](https://github.com/hakanaktt/acadrust/pull/843): regression tests that reproduced the data loss
 - [#850](https://github.com/hakanaktt/acadrust/pull/850): tests and a fix for the same gap in non-entity objects
 
+**[drawio-mcp](https://github.com/jgraph/drawio-mcp)**, draw.io's official MCP server (4 merged pull requests):
+
+- [#157](https://github.com/jgraph/drawio-mcp/pull/157): stop `set_page` from writing broken XML into a user's diagram file
+- [#155](https://github.com/jgraph/drawio-mcp/pull/155): fix shapes skipped by auto-layout when a label contains `>`
+- [#158](https://github.com/jgraph/drawio-mcp/pull/158), [#159](https://github.com/jgraph/drawio-mcp/pull/159): page lookup by name, CSV import with a byte order mark
+
 ### Tech I use
 
 | | |
