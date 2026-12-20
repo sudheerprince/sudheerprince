@@ -10,6 +10,8 @@ Tech Lead building **GenAI products** and **Python backends**. 9+ years in softw
 
 ### Open source
 
+**[trustbutaudit](https://github.com/sudheerprince/trustbutaudit)**, my own project: a Python CLI that finds leaked secrets, vulnerable packages and customer data going into logs or AI prompts, before you ship. It wraps Gitleaks, Trivy and Bandit and adds its own privacy checks, with India's DPDP Act and the GDPR in mind. Released on [PyPI](https://pypi.org/project/trustbutaudit/), with outside contributors from launch week.
+
 **[acadrust](https://github.com/hakanaktt/acadrust)**, a DXF/DWG library. I found that its DWG writer silently dropped large XDATA records:
 
 - [#843](https://github.com/hakanaktt/acadrust/pull/843): regression tests that reproduced the data loss
@@ -34,6 +36,7 @@ Tech Lead building **GenAI products** and **Python backends**. 9+ years in softw
 | **Data** | PostgreSQL, MySQL, Redis, Elasticsearch |
 | **CAD** | DXF/DWG (ezdxf), mxGraph / draw.io, SVG |
 | **Infra** | Docker, Nginx, AWS (EC2, S3, RDS), Linux |
+| **Security** | Gitleaks, Trivy, Bandit, secure CI pipelines, DPDP and GDPR reviews |
 
 ### Get in touch
 
